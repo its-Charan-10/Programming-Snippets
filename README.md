@@ -17,29 +17,25 @@
 
 ---
 
-```
-
----
-
 # Programs
 
 | Language | Program |
 |----------|---------|
 | Python | Hello World |
-| Python | Factorial | 
-| Python | Fibonacci | 
-| Java | Hello World | 
-| Java | Factorial | 
+| Python | Factorial |
+| Python | Fibonacci |
+| Java | Hello World |
+| Java | Factorial |
 | Java | Fibonacci |
 | C | Hello World |
-| C | Factorial | 
-| C | Fibonacci | 
+| C | Factorial |
+| C | Fibonacci |
 
 ---
 
 # Python Programs
 
-## python Hello World
+## Python Hello World
 
 **File:** `Python/hello_world.py`
 
@@ -238,5 +234,3 @@ int main() {
     return 0;
 }
 ```
-
----
