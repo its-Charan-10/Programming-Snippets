@@ -2,7 +2,6 @@
 
 > A collection of programming snippets in **Python**, **Java**, and **JavaScript**.
 
----
 
 ## Languages Included
 
