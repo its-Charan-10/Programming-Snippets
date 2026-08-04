@@ -1,9 +1,9 @@
 # Programming Snippets Library
 
-![Repository](https://img.shields.io/badge/Repository-Programming--Snippets-blue)
-![Python](https://img.shields.io/badge/Python-3.x-yellow)
-![Java](https://img.shields.io/badge/Java-17-orange)
-![C](https://img.shields.io/badge/C-GCC-blue)
+[Repository]
+[Python]
+[Java]
+[C]
 
 > A collection of basic programming snippets implemented in **Python**, **Java**, and **C**. This repository is designed for beginners to learn fundamental programming concepts.
 
@@ -23,23 +23,23 @@
 
 # Programs
 
-| Language | Program | Link |
-|----------|---------|------|
-| Python | Hello World | [Python Hello World](#python-hello-world) |
-| Python | Factorial | [Python Factorial](#python-factorial) |
-| Python | Fibonacci | [Python Fibonacci](#python-fibonacci) |
-| Java | Hello World | [Java Hello World](#java-hello-world) |
-| Java | Factorial | [Java Factorial](#java-factorial) |
-| Java | Fibonacci | [Java Fibonacci](#java-fibonacci) |
-| C | Hello World | [C Hello World](#c-hello-world) |
-| C | Factorial | [C Factorial](#c-factorial) |
-| C | Fibonacci | [C Fibonacci](#c-fibonacci) |
+| Language | Program |
+|----------|---------|
+| Python | Hello World |
+| Python | Factorial | 
+| Python | Fibonacci | 
+| Java | Hello World | 
+| Java | Factorial | 
+| Java | Fibonacci |
+| C | Hello World |
+| C | Factorial | 
+| C | Fibonacci | 
 
 ---
 
 # Python Programs
 
-## Python Hello World
+## python Hello World
 
 **File:** `Python/hello_world.py`
 
