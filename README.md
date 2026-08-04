@@ -1,9 +1,6 @@
 # Programming Snippets Library
 
-![GitHub](https://img.shields.io/badge/Repository-Programming--Snippets-blue)
-![Language](https://img.shields.io/badge/Languages-3-green)
-
-> A collection of beginner-friendly programming snippets in **Python**, **Java**, and **JavaScript**.
+> A collection of programming snippets in **Python**, **Java**, and **JavaScript**.
 
 ---
 
