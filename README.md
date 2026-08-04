@@ -1,11 +1,22 @@
 # Programming Snippets Library
 
-[Repository]
-[Python]
-[Java]
-[C]
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Java](https://img.shields.io/badge/Java-17-orange)
+![C](https://img.shields.io/badge/C-GNU-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 > A collection of basic programming snippets implemented in **Python**, **Java**, and **C**. This repository is designed for beginners to learn fundamental programming concepts.
+
+---
+
+## Table of Contents
+
+- [Languages Included](#languages-included)
+- [Programs](#programs)
+- [Python Programs](#python-programs)
+- [Java Programs](#java-programs)
+- [C Programs](#c-programs)
+- [Task Checklist](#task-checklist)
 
 ---
 
@@ -21,17 +32,16 @@
 
 | Language | Program |
 |----------|---------|
-| Python | Hello World |
-| Python | Factorial |
-| Python | Fibonacci |
-| Java | Hello World |
-| Java | Factorial |
-| Java | Fibonacci |
-| C | Hello World |
-| C | Factorial |
-| C | Fibonacci |
+| Python | [Hello World](Python/hello_world.py) |
+| Python | [Factorial](Python/factorial.py) |
+| Python | [Fibonacci](Python/fibonacci.py) |
+| Java | [Hello World](Java/HelloWorld.java) |
+| Java | [Factorial](Java/Factorial.java) |
+| Java | [Fibonacci](Java/Fibonacci.java) |
+| C | [Hello World](C/hello_world.c) |
+| C | [Factorial](C/factorial.c) |
+| C | [Fibonacci](C/fibonacci.c) |
 
----
 ---
 
 # Python Programs
@@ -152,6 +162,7 @@ public class Fibonacci {
 
         for (int i = 0; i < n; i++) {
             System.out.print(a + " ");
+
             int c = a + b;
             a = b;
             b = c;
@@ -175,6 +186,7 @@ public class Fibonacci {
 
 int main() {
     printf("Hello, World!\n");
+
     return 0;
 }
 ```
@@ -189,13 +201,14 @@ int main() {
 #include <stdio.h>
 
 int main() {
+
     int n, i;
     unsigned long long fact = 1;
 
     printf("Enter a number: ");
     scanf("%d", &n);
 
-    for (i = 1; i <= n; i++) {
+    for(i = 1; i <= n; i++) {
         fact *= i;
     }
 
@@ -215,16 +228,21 @@ int main() {
 #include <stdio.h>
 
 int main() {
+
     int n;
-    int a = 0, b = 1, c;
+    int a = 0;
+    int b = 1;
+    int c;
 
     printf("Enter number of terms: ");
     scanf("%d", &n);
 
     printf("Fibonacci Series:\n");
 
-    for (int i = 0; i < n; i++) {
+    for(int i = 0; i < n; i++) {
+
         printf("%d ", a);
+
         c = a + b;
         a = b;
         b = c;
@@ -235,3 +253,21 @@ int main() {
     return 0;
 }
 ```
+
+---
+
+# Task Checklist
+
+- [x] Repository created
+- [x] Python folder added
+- [x] Java folder added
+- [x] C folder added
+- [x] Three programs added for each language
+- [x] README.md created
+- [x] Internal links added
+- [x] Program links added
+- [x] Code blocks included
+- [x] Tables included
+- [x] Badges included
+- [x] Inline code included
+- [x] Block quotes included
